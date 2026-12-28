@@ -1,0 +1,6 @@
+{
+  "name": "The Gilded Christmas",
+  "description": "An intimate, enchanted 3D Christmas gift-opening experience crafted in emerald velvet and antique gold.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
