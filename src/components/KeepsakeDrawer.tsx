@@ -136,7 +136,7 @@ export function KeepsakeDrawer({ open, keepsakes, onClose, onToggleSave }: Keeps
             ) : (
               <>
                 {/* Single-line filter bar */}
-                <div className="flex gap-1.5 overflow-x-auto border-b border-[#d8ad52]/18 px-6 py-3 sm:px-7">
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-1 border-b border-[#d8ad52]/18 px-6 py-2.5 sm:px-7">
                   {FILTERS.map((f) => {
                     const active = filter === f.id;
                     return (
@@ -144,7 +144,7 @@ export function KeepsakeDrawer({ open, keepsakes, onClose, onToggleSave }: Keeps
                         key={f.id}
                         type="button"
                         onClick={() => setFilter(f.id)}
-                        className={`shrink-0 cursor-pointer border-b-2 px-2.5 py-1.5 font-body text-[12px] tracking-[0.03em] whitespace-nowrap transition-colors ${
+                        className={`shrink-0 cursor-pointer border-b-2 px-1 py-1.5 font-body text-[12px] tracking-[0.02em] whitespace-nowrap transition-colors ${
                           active
                             ? 'border-[#e6c36c] text-[#fff4d6]'
                             : 'border-transparent text-[#bca97c] hover:text-[#f2dfb0]'

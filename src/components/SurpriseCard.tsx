@@ -440,8 +440,8 @@ export function SurpriseCard({
         {onClose && <CloseButton onClose={onClose} tone="light" />}
         <div className="pointer-events-none absolute inset-3 border border-[#b98b34]/22" />
 
-        <div className="mb-4 flex items-center justify-between border-b border-[#b98b34]/30 pb-3">
-          <p className="font-body text-[12px] italic tracking-[0.04em] text-[#7c5c1e]">
+        <div className="mb-4 flex items-center justify-between gap-3 border-b border-[#b98b34]/30 pb-3">
+          <p className="min-w-0 font-body text-[12px] italic leading-[1.4] tracking-[0.04em] text-[#7c5c1e]">
             {surprise.label}
             <RarityTag rarity={surprise.rarity} tone="light" />
           </p>
@@ -504,7 +504,7 @@ export function SurpriseCard({
         {/* Illustrated front vista */}
         <div className="relative h-[168px] w-full overflow-hidden border-b border-[#b98b34]/40 bg-[#072219]">
           <PostcardSceneArt scene={surprise.scene} />
-          <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#04140f]/82 via-[#04140f]/35 to-transparent px-5 pt-7 pb-3">
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#04140f]/94 via-[#04140f]/60 to-transparent px-5 pt-10 pb-3">
             <p className="font-body text-[11px] italic tracking-[0.06em] text-[#ecd18a]">
               {surprise.location || 'Greetings from afar'}
             </p>
